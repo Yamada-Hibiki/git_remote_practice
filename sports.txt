@@ -2,3 +2,4 @@ basket
 gym
 bike
 badminton
+MMA
