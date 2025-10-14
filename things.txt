@@ -2,3 +2,4 @@ ambition
 CS
 bike
 sports
+effort
