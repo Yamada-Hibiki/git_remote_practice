@@ -3,3 +3,4 @@ CS
 bike
 sports
 effort
+easy
