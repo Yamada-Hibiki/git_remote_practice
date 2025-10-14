@@ -1,3 +1,4 @@
 basket
 gym
 bike
+badminton
